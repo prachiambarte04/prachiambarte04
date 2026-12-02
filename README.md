@@ -1,6 +1,6 @@
 # Hi, I'm Prachi Ambarte 👋
 
-💼 Aspiring Data Analyst / ML Engineer
+💼 MIS Executive / Aspiring Data Analyst / ML Engineer
 
 📌 Skills: Data Science | Python | Machine Learning | AI
 
